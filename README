@@ -1,0 +1,12 @@
+I personally completed this assignment on an Intel Ubuntu VM
+
+I created the SteeringBehaviors as a header file and put it in the include folder along with the boid png's
+
+To run each program, enter the respective folder, Part 1, Part 2, Part3, and Part 4 then:
+
+make
+./main
+make clean
+
+
+(Part3Tests was my original implementation that I scrapped and kept for comparison, can be run the same way)
